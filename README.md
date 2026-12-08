@@ -61,6 +61,7 @@ Every prompt and response costs tokens, and coding agents burn through them fast
 
 - [codex-agent-mem](https://github.com/MarceloCaporale/codex-agent-mem) - Local-first MCP memory layer for Codex and Claude with compact, token-saving context packs. ![Stars](https://img.shields.io/github/stars/MarceloCaporale/codex-agent-mem?style=social)
 - [mnemosyne](https://github.com/castnettech/mnemosyne) - Zero-dependency knowledge compression, ingestion, and hybrid retrieval engine. ![Stars](https://img.shields.io/github/stars/castnettech/mnemosyne?style=social)
+- [past.dev Claude Code plugin](https://github.com/pastdotdev/claude-code-plugin) - Claude Code plugin that saves sessions to the past.dev memory API and briefs each new session with recalled context instead of replaying full history. ![Stars](https://img.shields.io/github/stars/pastdotdev/claude-code-plugin?style=social)
 - [Zep](https://github.com/getzep/zep) - Context engineering platform that assembles relationship-aware context from a temporal knowledge graph. ![Stars](https://img.shields.io/github/stars/getzep/zep?style=social)
 
 ## Output Compression
