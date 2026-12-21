@@ -25,6 +25,7 @@ Every prompt and response costs tokens, and coding agents burn through them fast
 
 > Drop-in proxies, plugins, hooks, and MCP servers that cut tokens for Claude Code, Codex, Copilot, Cursor, and Aider.
 
+- [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Local Rust CLI that compresses prompts, logs, and JSON, estimates tokens, and tracks usage budgets so Claude limits last longer. ![Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social)
 - [claude-rolling-context](https://github.com/NodeNestor/claude-rolling-context) - Claude Code plugin that compresses old messages while keeping recent context verbatim. ![Stars](https://img.shields.io/github/stars/NodeNestor/claude-rolling-context?style=social)
 - [claude-shorthand](https://github.com/gladehq/claude-shorthand) - LLMLingua-2 prompt-compression hook for Claude Code. ![Stars](https://img.shields.io/github/stars/gladehq/claude-shorthand?style=social)
 - [ClaudeShrink](https://github.com/g-akshay/ClaudeShrink) - Claude Code skill that shrinks large prompts and files with LLMLingua to save tokens. ![Stars](https://img.shields.io/github/stars/g-akshay/ClaudeShrink?style=social)
